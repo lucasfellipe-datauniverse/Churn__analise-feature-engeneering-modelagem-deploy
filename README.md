@@ -4,5 +4,5 @@
 - Regra atual considerada: usuario que nao realiza atividade por mais de 28 dias.
 
 ## Documentação 
-Este projeto foi desenvolvido no databricks
-Para contexto técnico e governança, consultar a pasta [docs](docs/README.md).
+- Este projeto foi desenvolvido no databricks
+- Para contexto técnico, consultar a pasta [docs](docs/README.md).
