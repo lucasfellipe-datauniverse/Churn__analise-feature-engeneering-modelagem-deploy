@@ -61,9 +61,5 @@ Previsao e churn_tables.gold.churn_score
 ## Controles exigidos antes de producao
 
 - [PENDENTE] Catalogo de dados e classificacao de criticidade.
-- [PENDENTE] Permissoes por usuario, grupo e job.
-- [PENDENTE] Segredos fora do notebook e em cofre aprovado.
-- [PENDENTE] Lock de dependencias e runtime.
 - [PENDENTE] Pipeline CI/CD com testes automatizados.
-- [PENDENTE] Regressao de schema e compatibilidade.
 - [PENDENTE] Linhagem tecnica no Unity Catalog ou ferramenta institucional.
