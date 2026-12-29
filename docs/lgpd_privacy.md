@@ -1,8 +1,5 @@
 # LGPD e privacidade
 
-## Status
-
-Documento tecnico em andamento. A base legal, finalidade e fluxos reais dependem de aprovacao formal do Encarregado de Dados, Juridico e Compliance.
 
 ## Dados envolvidos
 
@@ -25,21 +22,6 @@ Finalidade técnica declarada:
 - Analisar probabilidade de churn em plataforma de streaming
 - Auxiliar campanhas de retencao
 
-Qualquer novo uso exige avaliacao de compatibilidade e aprovacao.
-
-## Base legal
-
-
-Registrar uma das bases permitidas aplicável ao contexto, como:
-
-- Execucao de contrato
-- Obrigacao legal
-- Legítimo interesse com balanceamento
-- Consentimento
-- Outra base legal aplicavel
-
-Nao presumir consentimento.
-
 ## Minimização
 
 - Reavaliar a necessidade de todas as features.
@@ -49,8 +31,6 @@ Nao presumir consentimento.
 - Bloquear campos sensiveis sem caso de uso aprovado.
 
 ## Avaliacao de impacto
-
-Executar RIPD/DPIA ou processo institucional equivalente antes de producao quando houver risco relevante.
 
 Itens a preencher:
 
