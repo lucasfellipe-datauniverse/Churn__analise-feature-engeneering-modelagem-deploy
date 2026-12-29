@@ -12,7 +12,7 @@
 | `idProduto` | String/ID | Identificador do produto | Tabela Silver |
 | `descNomeProduto` | String | Nome do produto | Tabela Silver |
 | `vlPontosTransacao` | Decimal/Numeric | Valor positivo ou negativo de pontos | Tabela Silver |
-| `flagAtividade` | Integer 0/1 | Alvo do modelo | `[PENDENTE: definicao/geracao formal]` |
+| `flagAtividade` | Integer 0/1 | Alvo do modelo |  |
 
 ## Perfil e recencia
 

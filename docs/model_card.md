@@ -6,10 +6,9 @@
 |---|---|
 | Nome | Modelo de previsao de churn |
 | Versao | `[PENDENTE]` |
-| Proprietario | `[PENDENTE]` |
-| Desenvolvedor | `[PENDENTE]` |
-| Validador independente | `[PENDENTE]` |
-| Estado | Em desenvolvimento / nao aprovado |
+| Proprietario | lucasfellipe-datauniverse |
+| Desenvolvedor | lucasfellipe-datauniverse |
+| Estado | Em desenvolvimento |
 | Data de corte documental | 29/12/2026 |
 
 ## Objetivo
@@ -17,8 +16,6 @@
 Prever a probabilidade de um usuario ficar inativo por mais de 28 dias. O resultado pode apoiar campanhas de retencao ou analises internas.
 
 **Uso permitido:** testes de retencao, segmentacao analitica e priorizacao sob supervisao humana.
-
-**Uso proibido sem aprovacao:** concessao ou negacao de credito, bloqueio de conta, cobranca, preco discriminatorio, analise individual automatizada, decisao automatizada de alta criticidade ou uso fora da finalidade aprovada.
 
 ## Definicao do alvo
 
@@ -100,11 +97,5 @@ Consultar [monitoring.md](monitoring.md). Thresholds atuais nao sao, por si, apr
 
 | Responsabilidade | Nome / cargo | Status |
 |---|---|---|
-| Proprietario | | `[PENDENTE]` |
-| Desenvolvedor | | `[PENDENTE]` |
-| Validador independente | | `[PENDENTE]` |
-| Dono dos dados | | `[PENDENTE]` |
-| Compliance | | `[PENDENTE]` |
-| Privacidade/LGPD | | `[PENDENTE]` |
-| Seguranca | | `[PENDENTE]` |
-| Operacao | | `[PENDENTE]` |
+| Proprietario | | lucasfellipe-datauniverse |
+| Desenvolvedor | | lucasfellipe-datauniverse |

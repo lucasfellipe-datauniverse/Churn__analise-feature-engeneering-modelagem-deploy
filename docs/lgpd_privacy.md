@@ -29,7 +29,6 @@ Qualquer novo uso exige avaliacao de compatibilidade e aprovacao.
 
 ## Base legal
 
-`[PENDENTE - APROVACAO JURIDICA]`
 
 Registrar uma das bases permitidas aplicável ao contexto, como:
 
@@ -77,19 +76,6 @@ Definir processo para:
 - Informacao sobre uso e logica
 
 O canal institucional deve ser registrado.
-
-## Controles
-
-| Controle | Implementacao |
-|---|---|
-| Criptografia | [PENDENTE] |
-| Mascaramento | [PENDENTE] |
-| Separacao de acessos | [PENDENTE] |
-| Auditoria | [PENDENTE] |
-| Retencao | [PENDENTE] |
-| Descarte seguro | [PENDENTE] |
-| Logs sem dados sensiveis | [PENDENTE] |
-| Transferencia internacional | [PENDENTE] |
 
 ## Decisao automatizada
 

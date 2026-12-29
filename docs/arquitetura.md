@@ -55,7 +55,7 @@ Previsao e churn_tables.gold.churn_score
 
 - Todas as features historicas são calculadas ate `date('{date}')`.
 - O treino considera a data mais recente como OOT.
-- A predição usa o modelo registrado em `models:/churn_models.models.model_churn@production`.
+- A rpedição usa o modelo registrado em `models:/churn_models.models.model_churn@production`.
 - Os resultados incluem `dtRef`, `idCliente`, `ChurnScore_0` e `ChurnScore_1`.
 
 ## Controles exigidos antes de producao
