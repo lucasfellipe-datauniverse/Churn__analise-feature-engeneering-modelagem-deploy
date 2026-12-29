@@ -81,17 +81,14 @@ O repositório não demonstra analise formal de viés ou efeitos desproporcionai
 
 ## Limitacoes
 
-- Base criada para um streaming, nao necessariamente representativa de todos os produtos bancarios.
 - Risco de drift por mudanca de comportamento ou de plataformas.
-- Possibilidade de vazamento temporal se novas tabelas forem incorporadas.
 - O split aleatorio pode misturar observacoes temporais em treino/teste.
 - O corte de 0,50 pode nao ser otimo para custos de negocio.
-- Falta validacao externa em dados reais e avaliacoes independentes.
 - Features derivadas de identificadores ou eventos podem mudar sem controle de schema.
 
 ## Monitoramento
 
-Consultar [monitoring.md](monitoring.md). Thresholds atuais nao sao, por si, aprovados para producao.
+Consultar [monitoring.md](monitoring.md).
 
 ## Governanca
 
